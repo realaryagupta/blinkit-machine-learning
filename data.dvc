@@ -1,0 +1,6 @@
+outs:
+- md5: b0a585fc6583a83f834478a742acecce.dir
+  size: 4539997
+  nfiles: 12
+  hash: md5
+  path: data
